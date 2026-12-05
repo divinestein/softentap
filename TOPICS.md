@@ -4,6 +4,7 @@ Published guides, newest first. Check here before picking a topic so nothing is 
 
 | Date | Guide | File | Cluster |
 | --- | --- | --- | --- |
+| 2026-12-04 | 10 gpg Hard Water With Iron: Can a Softener Handle Both? | `articles/10-gpg-hard-water-with-iron.html` | gpg/ppm decision pages |
 | 2026-12-02 | Is 150 or 200 ppm Hard Water? What It Means for a Softener | `articles/is-150-or-200-ppm-hard-water.html` | gpg/ppm decision pages |
 | 2026-11-30 | Do You Need a Water Softener at 20 to 25 Grains per Gallon? | `articles/do-you-need-a-softener-at-20-to-25-gpg.html` | gpg decision pages |
 | 2026-11-27 | Independence, MO Water Hardness: What the Courtney Bend Numbers Mean for a Softener | `articles/independence-mo-water-hardness.html` | City / utility reports |
@@ -15,7 +16,7 @@ Published guides, newest first. Check here before picking a topic so nothing is 
 | 2026-11-18 | How to read your water hardness report (WaterOne example) | `articles/read-water-hardness-report.html` | City / utility reports |
 
 ## Next candidates
-- More gpg/ppm decision pages: “is 150 / 200 ppm enough to soften?”, “10 gpg plus iron” (10–15 gpg done 2026-11-25, 20–25 gpg done 2026-11-30; 150/200 ppm page done 2026-12-02; next sensible gap is 16–19 gpg or “10 gpg plus iron”)
+- More gpg/ppm decision pages: “is 150 / 200 ppm enough to soften?”, “10 gpg plus iron” (10–15 gpg done 2026-11-25, 20–25 gpg done 2026-11-30; 150/200 ppm page done 2026-12-02; “10 gpg plus iron” done 2026-12-04; next sensible gap is 16–19 gpg)
 - Softener operating cost at 8 vs 15 vs 25 gpg (salt + regeneration water, cited figures only; 10/12/15 and 20/22/25 gpg salt tables now on the gpg pages, so focus on full cost vs conditioner vs no treatment)
 - More Kansas City–area utility CCR walkthroughs (Olathe, Lee’s Summit) — KC Water done 2026-11-23, Independence done 2026-11-27. Olathe note: olatheks.gov blocks curl and its report is image-based; third-party sites quote conflicting hardness (400 mg/L looks like the SMCL column, not a result), so pull the KDHE CCR for KS2009115 directly before writing
 - Lead in KC-area tap water: reading the 90th-percentile line and choosing a certified filter
