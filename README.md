@@ -69,6 +69,7 @@ After DNS has propagated, you can turn on **Enforce HTTPS** in the repository Pa
 - `articles/kansas-city-mo-water-hardness.html`
 - `articles/do-you-need-a-softener-at-10-to-15-gpg.html`
 - `articles/kansas-city-ks-water-hardness.html`
+- `articles/olathe-ks-water-hardness.html`
 
 Published topics are logged in `TOPICS.md`.
 
