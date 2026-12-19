@@ -4,6 +4,7 @@ Published guides, newest first. Check here before picking a topic so nothing is 
 
 | Date | Guide | File | Cluster |
 | --- | --- | --- | --- |
+| 2026-12-18 | Omaha, NE Water Hardness: What M.U.D.’s 9 gpg Average (8–13 gpg) Means for a Softener | `articles/omaha-ne-water-hardness.html` | City / utility reports |
 | 2026-12-16 | Olathe, KS Water Hardness: What the City’s 150 mg/L Means for a Softener | `articles/olathe-ks-water-hardness.html` | City / utility reports |
 | 2026-12-14 | Kansas City, KS Water Hardness: What BPU’s 280 ppm Means for a Softener | `articles/kansas-city-ks-water-hardness.html` | City / utility reports |
 | 2026-12-11 | What Does a Water Softener Cost to Run at 8, 15 and 25 gpg? | `articles/water-softener-running-cost-by-hardness.html` | Running cost |
@@ -23,5 +24,5 @@ Published guides, newest first. Check here before picking a topic so nothing is 
 ## Next candidates
 - More gpg/ppm decision pages: “is 150 / 200 ppm enough to soften?”, “10 gpg plus iron” (10–15 gpg done 2026-11-25, 20–25 gpg done 2026-11-30; 150/200 ppm page done 2026-12-02; “10 gpg plus iron” done 2026-12-04; 16–19 gpg done 2026-12-09; gpg band series now covers 8 through 25)
 - (done 2026-12-11) Softener operating cost at 8 vs 15 vs 25 gpg (salt + regeneration water, cited figures only; 10/12/15 and 20/22/25 gpg salt tables now on the gpg pages, so focus on full cost vs conditioner vs no treatment)
-- More Kansas City–area utility CCR walkthroughs — KC Water done 2026-11-23, Independence done 2026-11-27, Lee’s Summit done 2026-12-07, Kansas City, KS (BPU) done 2026-12-14, Olathe done 2026-12-16 (used the text-readable 2025 report, 2024 data: 150 mg/L single sample; the 400 is the SMCL column. The city page now headlines a 2026 report (2025 data) that we could not extract; third-party sites quote ~158–160 mg/L for it — verify from the city PDF and update the Olathe page when readable). Next: Overland Park/WaterOne-only page is largely covered by the WaterOne walkthrough, so consider Topeka, Lawrence, Wichita, Omaha (MUD) or Des Moines next
+- More Kansas City–area utility CCR walkthroughs — KC Water done 2026-11-23, Independence done 2026-11-27, Lee’s Summit done 2026-12-07, Kansas City, KS (BPU) done 2026-12-14, Olathe done 2026-12-16 (used the text-readable 2025 report, 2024 data: 150 mg/L single sample; the 400 is the SMCL column. The city page now headlines a 2026 report (2025 data) that we could not extract; third-party sites quote ~158–160 mg/L for it — verify from the city PDF and update the Olathe page when readable). Next: Overland Park/WaterOne-only page is largely covered by the WaterOne walkthrough, so consider Topeka, Lawrence, Wichita, Omaha (MUD) done 2026-12-18; consider Topeka, Lawrence, Wichita or Des Moines next
 - Lead in KC-area tap water: reading the 90th-percentile line and choosing a certified filter
